@@ -1,0 +1,159 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-container {
+    min-height: 100vh; /* Obligatorio para que la sección tenga altura */
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.9) 20%, rgb(255 246 247 / 28%) 80%), url(../img/coca.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Opcional: le da un efecto elegante al hacer scroll */
+}
+
+/* El efecto de la tarjeta de la derecha */
+.glass-hero-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    width: 320px;
+    margin-left: auto;
+    transform: rotate(2deg); /* Un toque de diseño como en la imagen */
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Estilo Glassmorphism */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1); /* Blanco muy transparente */
+    backdrop-filter: blur(15px); /* Desenfoque del fondo */
+    -webkit-backdrop-filter: blur(15px);
+    transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Iconos circulares */
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.product-card {
+    border-radius: 25px !important;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Colores de fondo suaves para cada tarjeta */
+.bg-soft-red { background-color: #fdf2f2; }
+.bg-soft-orange { background-color: #fff7ed; }
+.bg-soft-green { background-color: #f0fdf4; }
+.bg-soft-blue { background-color: #f0f9ff; }
+
+/* Contenedor del ícono */
+.icon-container {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Botón circular "+" */
+.add-btn {
+    width: 30px;
+    height: 30px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #6c757d;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.channels-section {
+    background-color: #f8f9f8;
+}
+
+/* Iconos de los canales */
+.channel-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.2rem;
+}
+
+.transition-hover:hover {
+    background-color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+/* Tarjeta superpuesta en la imagen */
+.juntos-card {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+    background: rgba(45, 45, 45, 0.4); /* Fondo oscuro traslúcido */
+    backdrop-filter: blur(15px); /* Efecto cristal */
+    -webkit-backdrop-filter: blur(15px);
+}
+
+/* Animación sutil para la imagen */
+.main-img-wrapper img {
+    transition: transform 0.5s ease;
+}
+
+.main-img-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* Estilo para los iconos dentro de las cards de misión */
+.icon-bg {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.mission-section{
+    background-image: linear-gradient(to right, rgb(143 7 7 / 68%) 20%, rgb(231 0 27 / 28%) 80%), url(../img/meet.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
